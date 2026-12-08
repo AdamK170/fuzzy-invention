@@ -1,2 +1,2 @@
-# fuzzy-invention
+# AI-For-The-Arts
 .
